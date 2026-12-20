@@ -22,3 +22,7 @@ OpenRateVC 是一个面向创业者的离线优先投资人筛选与尽调助手
 ## 联系方式
 
 微信：`16722544`
+
+## License
+
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
